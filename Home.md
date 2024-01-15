@@ -6,13 +6,7 @@ Dit document beschrijft het proces van de devlife cycle van de website.
 
 ## Bouwen
 
-### Versiebeheer
 
-We hebben gebruik gemaakt van Git voor versiebeheer. De repository is opgezet met branches voor verschillende functionaliteiten, zoals `main`, `feature/design`, en `feature/testing`.
-
-```bash
-git checkout -b feature/design
-```
 
 ## Design
 
