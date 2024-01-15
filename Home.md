@@ -7,8 +7,11 @@ Dit document beschrijft het proces van de devlife cycle van de website.
 ## Bouwen
 
 
-
 ## Design
+
+### Schetsen
+
+<img src="https://i.imgur.com/QHAQNsp.jpg">
 
 ### Lettertypen en Kleuren
 
