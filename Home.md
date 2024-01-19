@@ -44,10 +44,21 @@ Een belangrijk aspect van ons ontwerp was de responsiviteit. Met behulp van medi
 
 ### User Test
 
-1. De gebruiker kan overzichtelijk de huidige temperatuur lezen.
+#### Tests
 
-2. De gebruiker kan mogelijke activiteiten bekijken.
+**1. De gebruiker kan overzichtelijk de huidige temperatuur lezen.**
 
+_(User 1: De website heeft een overzichtelijke opmaak)_
+
+**2. De gebruiker kan mogelijke activiteiten bekijken.**
+
+_(User 1: Maak de knop van interactie nog duidelijker)_
+
+#### Scenario's
+
+1. Je wilt met de familie een bbq plannen voor vrijdag maar wilt graag weten of dat een goede activiteit is.
+
+2. Je vrienden vragen of je mee gaat met schaatsen, maar je hebt geen zin in een warme schaats dag.
 
 ### Eenheidstesten
 
