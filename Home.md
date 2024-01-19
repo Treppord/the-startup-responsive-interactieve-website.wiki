@@ -4,6 +4,9 @@
 
 Dit document beschrijft het proces van de devlife cycle van de website.
 
+
+### User Story
+
 ## Bouwen
 
 
@@ -33,6 +36,9 @@ Een belangrijk aspect van ons ontwerp was de responsiviteit. Met behulp van medi
 ```
 
 ## Testing
+
+
+### User Test
 
 ### Eenheidstesten
 
