@@ -46,13 +46,17 @@ Een belangrijk aspect van ons ontwerp was de responsiviteit. Met behulp van medi
 
 #### Tests
 
-**1. De gebruiker kan overzichtelijk de huidige temperatuur lezen.**
+**1. De gebruiker kan overzichtelijk de huidige temperatuur vinden.**
 
 _(User 1: De website heeft een overzichtelijke opmaak)_
+
+_(User 2: De temperatuur sprong gelijk uit de website, dus heel overzichtelijk)_
 
 **2. De gebruiker kan mogelijke activiteiten bekijken.**
 
 _(User 1: Maak de knop van interactie nog duidelijker)_
+
+_(User 2: Staat overduidelijk rechts met cursor aangepast en text.)_
 
 #### Scenario's
 
