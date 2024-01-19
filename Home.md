@@ -7,6 +7,10 @@ Dit document beschrijft het proces van de devlife cycle van de website.
 
 ### User Story
 
+1. Als gebruiker wil ik overzicht hebben over de activiteiten die ik over de gehele week kan plannen binnen Nederland.
+
+2. Als gebruiker wil ik activiteiten kunnen bekijken en zien of ze mogelijk zijn.
+
 ## Bouwen
 
 
@@ -39,6 +43,11 @@ Een belangrijk aspect van ons ontwerp was de responsiviteit. Met behulp van medi
 
 
 ### User Test
+
+1. De gebruiker kan overzichtelijk de huidige temperatuur lezen.
+
+2. De gebruiker kan mogelijke activiteiten bekijken.
+
 
 ### Eenheidstesten
 
