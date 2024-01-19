@@ -6,11 +6,15 @@ _(User 1: De website heeft een overzichtelijke opmaak)_
 
 _(User 2: De temperatuur sprong gelijk uit de website, dus heel overzichtelijk)_
 
+_(User 3: Goed hoe het design van de website de temperatuur meteen laat zien)_
+
 **2. De gebruiker kan mogelijke activiteiten bekijken.**
 
 _(User 1: Maak de knop van interactie nog duidelijker)_
 
-_(User 2: Staat overduidelijk rechts met cursor aangepast en text.)_
+_(User 2: Staat overduidelijk rechts met cursor aangepast en text)_
+
+_(User 3: De activiteiten mogen iets meer uitgeschreven worden maar over het algemeen wel duidelijk)_
 
 #### Scenario's
 
