@@ -4,6 +4,8 @@
 
 Dit document beschrijft het proces van de devlife cycle van de website.
 
+Binnen elk kopje is te vinden in welke stap ik mij bevond en hoe ik dit heb uitgevoerd.
+
 
 ### User Story
 
