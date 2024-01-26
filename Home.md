@@ -11,6 +11,5 @@ Dit document beschrijft het proces van de devlife cycle van de website.
 
 2. Als gebruiker wil ik activiteiten kunnen bekijken en zien of ze mogelijk zijn.
 
-## Bouwen
 
 
